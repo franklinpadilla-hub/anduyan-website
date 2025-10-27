@@ -1,0 +1,84 @@
+/* Modern clean style for Anduyan National High School */
+/* Fonts: Poppins (linked in HTML) */
+:root{
+  --primary: #c20000; /* red */
+  --accent: #f9cc00;  /* yellow */
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --muted: #5b636b;
+  --container: 1100px;
+  --radius: 12px;
+  --shadow: 0 8px 22px rgba(23,31,45,0.08);
+}
+
+*{box-sizing:border-box}
+body{font-family:'Poppins',system-ui,Segoe UI,Roboto,Arial; background:var(--bg); color:#111; margin:0; -webkit-font-smoothing:antialiased}
+.container{max-width:var(--container); margin:0 auto; padding:28px}
+
+/* Header */
+.site-header{background:transparent; padding-top:18px}
+.header-inner{display:flex; align-items:center; justify-content:space-between; gap:20px}
+.brand{display:flex; align-items:center; gap:14px}
+.logo{width:84px; height:84px; border-radius:14px}
+.brand-text h1{margin:0; font-size:20px; color:var(--primary); font-weight:700}
+.tagline{margin:0; color:var(--muted); font-size:13px}
+
+/* Nav */
+.main-nav a{margin-left:14px; text-decoration:none; color:var(--muted); padding:8px 12px; border-radius:8px; font-weight:600}
+.main-nav a:hover{background:rgba(0,0,0,0.04)}
+.btn-primary{background:var(--primary); color:#fff; padding:8px 12px; border-radius:10px}
+
+/* Hero */
+.hero-card{display:flex; gap:24px; align-items:center; background:var(--card); padding:26px; border-radius:var(--radius); box-shadow:var(--shadow)}
+.hero-left h2{margin:0 0 10px 0; font-size:28px; color:var(--primary)}
+.lead{color:var(--muted); margin:0 0 16px 0}
+.cta-row .btn{display:inline-block; margin-right:10px; background:var(--primary); color:#fff; padding:10px 14px; border-radius:10px; text-decoration:none}
+.cta-row .btn-light{background:#fff; border:1px solid rgba(0,0,0,0.06); color:var(--primary)}
+
+/* Stats */
+.stats{display:flex; gap:14px}
+.stats div{background:linear-gradient(180deg, rgba(198,0,0,0.06), rgba(249,204,0,0.03)); padding:10px 14px; border-radius:10px; text-align:center}
+.stats strong{display:block; font-size:18px; color:var(--primary)}
+
+/* Cards grid */
+.cards-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:18px}
+.card{background:var(--card); padding:18px; border-radius:12px; box-shadow:var(--shadow); border:1px solid rgba(0,0,0,0.04)}
+.card.highlight{border-left:6px solid var(--accent)}
+
+/* Page card */
+.page-card{background:var(--card); padding:24px; border-radius:12px; box-shadow:var(--shadow); margin-top:18px}
+.list .list-item{padding:14px; border-bottom:1px solid rgba(0,0,0,0.04)}
+
+/* Events grid */
+.grid-events{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
+.event-card{background:linear-gradient(180deg, rgba(255,250,235,1), #fff); padding:14px; border-radius:10px; border:1px solid rgba(0,0,0,0.04)}
+
+/* Faculty */
+.faculty-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+.faculty-card{display:flex; gap:12px; align-items:center; background:var(--card); padding:12px; border-radius:10px; box-shadow:var(--shadow)}
+.avatar{width:56px; height:56px; background:linear-gradient(135deg,var(--accent),var(--primary)); color:#fff; display:flex; align-items:center; justify-content:center; border-radius:10px; font-weight:700}
+
+/* Contact form */
+.contact-form{margin-top:12px; display:block; gap:12px}
+.form-row{display:flex; gap:12px}
+.contact-form label{display:block; width:100%}
+.contact-form input, .contact-form textarea{width:100%; padding:12px; border-radius:10px; border:1px solid rgba(0,0,0,0.06)}
+.form-actions{display:flex; gap:12px; margin-top:12px}
+.btn{background:var(--primary); color:#fff; padding:10px 14px; border-radius:10px; border:none; cursor:pointer}
+.btn-ghost{background:#fff; border:1px solid rgba(0,0,0,0.06); color:var(--muted)}
+
+/* Footer */
+.site-footer{margin-top:28px; padding:18px 0; color:var(--muted)}
+
+/* Responsive */
+@media(max-width:900px){
+  .cards-grid{grid-template-columns:1fr 1fr; grid-auto-rows:min-content}
+  .faculty-grid{grid-template-columns:1fr}
+  .grid-events{grid-template-columns:1fr}
+  .form-row{flex-direction:column}
+}
+@media(max-width:600px){
+  .header-inner{flex-direction:column; align-items:flex-start}
+  .cards-grid{grid-template-columns:1fr}
+  .stats{flex-direction:column}
+}
